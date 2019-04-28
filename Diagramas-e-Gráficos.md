@@ -9,3 +9,6 @@ diagrama-er.png
 
 diagrama-sequencia.png
 ![](https://raw.githubusercontent.com/matheusbuldrini/eswqa/master/diagrama-sequencia.png)
+
+burndown.png
+![](https://raw.githubusercontent.com/matheusbuldrini/eswqa/master/burndown.png)
