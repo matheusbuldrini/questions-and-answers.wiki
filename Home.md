@@ -1,1 +1,1 @@
-[Diagramas e Gráficos](https://github.com/matheusbuldrini/eswqa/wiki/Diagramas-e-Gr%C3%A1ficos)
+* [Diagramas e Gráficos](https://github.com/matheusbuldrini/eswqa/wiki/Diagramas-e-Gr%C3%A1ficos)
