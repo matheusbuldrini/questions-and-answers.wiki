@@ -7,7 +7,7 @@
 ### Diagrama de Sequencia
 ![](https://raw.githubusercontent.com/matheusbuldrini/eswqa/master/diagrama-sequencia.png)
 
-### Diagrama Entidade Relacionamento
+### Diagrama Entidade-Relacionamento
 ![](https://raw.githubusercontent.com/matheusbuldrini/eswqa/master/diagrama-er.png)
 
 ### Burndown Chart
