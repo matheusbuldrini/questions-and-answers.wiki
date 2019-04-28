@@ -1,14 +1,14 @@
-diagrama-caso-de-uso.png
+### Diagrama de Caso de Uso
 ![](https://raw.githubusercontent.com/matheusbuldrini/eswqa/master/diagrama-caso-de-uso.png)
 
-diagrama-classes.png
+### Diagrama de Classes
 ![](https://raw.githubusercontent.com/matheusbuldrini/eswqa/master/diagrama-classes.png)
 
-diagrama-er.png
+### Diagrama ER
 ![](https://raw.githubusercontent.com/matheusbuldrini/eswqa/master/diagrama-er.png)
 
-diagrama-sequencia.png
+### Diagrama de Sequencia
 ![](https://raw.githubusercontent.com/matheusbuldrini/eswqa/master/diagrama-sequencia.png)
 
-burndown.png
+### Burndown Chart
 ![](https://raw.githubusercontent.com/matheusbuldrini/eswqa/master/burndown.png)
