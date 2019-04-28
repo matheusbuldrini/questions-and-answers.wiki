@@ -4,11 +4,11 @@
 ### Diagrama de Classes
 ![](https://raw.githubusercontent.com/matheusbuldrini/eswqa/master/diagrama-classes.png)
 
-### Diagrama ER
-![](https://raw.githubusercontent.com/matheusbuldrini/eswqa/master/diagrama-er.png)
-
 ### Diagrama de Sequencia
 ![](https://raw.githubusercontent.com/matheusbuldrini/eswqa/master/diagrama-sequencia.png)
+
+### Diagrama ER
+![](https://raw.githubusercontent.com/matheusbuldrini/eswqa/master/diagrama-er.png)
 
 ### Burndown Chart
 ![](https://raw.githubusercontent.com/matheusbuldrini/eswqa/master/burndown.png)
